@@ -14,6 +14,7 @@
 | **QuoteX (TextTalk: Quotes Daily)** | Turns quotes into shareable images and videos with custom fonts and backgrounds. | [Android](https://play.google.com/store/apps/details?id=com.logipx.mindfulquotes) |
 | **VocabUp** | Helps learners practice English vocabulary with short exercises and quizzes. | [Android](https://play.google.com/store/apps/details?id=com.userlify.vocabup) |
 | **UDF Scanner** | Scans, crops and enhances documents, then exports them as PDFs. | [iOS](https://apps.apple.com/us/app/udf-smart-lens-scan-to-pdf/id1592729125) |
+| **Vocapic: Picture Flash Cards** | Lets parents and teachers make flashcards with their own photos and voice recordings. | [Android](https://play.google.com/store/apps/details?id=com.userlify.flashcardmaker) |
 
 ## My work at Geonode
 
