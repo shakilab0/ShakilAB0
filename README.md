@@ -14,8 +14,9 @@ I build Android, iOS and Windows apps with Flutter and Dart. At Geonode, I built
 | --- | --- | --- |
 | **Zenshield VPN** | Lets users choose a VPN server and manage their connection. | [Windows and Android](https://zenshield.com/download) |
 | **Sleep Sounds** | Lets listeners mix nature sounds and set a sleep timer. | [Android](https://play.google.com/store/apps/details?id=com.relaxing.nature.soothing.sounds) · [iOS](https://apps.apple.com/us/app/sleep-sounds-white-noise-mix/id6754354522) |
-| **Text Background** | Turns quotes into shareable images with custom fonts and backgrounds. | [Android](https://play.google.com/store/apps/details?id=com.taagidtech.statusbackground) |
-| **Save The Link** | Organizes saved links in a single bookmark library. | [Android](https://play.google.com/store/apps/details?id=com.userlify.savethelink) |
+| **Status Background** | Turns quotes into shareable images with custom fonts and backgrounds. | [Android](https://play.google.com/store/apps/details?id=com.taagidtech.statusbackground) · [iOS](https://apps.apple.com/us/app/status-background/id1581085198) |
+| **Save The Link** | Organizes saved links in a single bookmark library. | [Android](https://play.google.com/store/apps/details?id=com.userlify.savethelink) · [iOS](https://apps.apple.com/us/app/save-the-link-bookmark-manager/id6785548582) |
+| **Lucid HRM** | Lets employees check attendance records, request leave and track approvals. | [Android](https://play.google.com/store/apps/details?id=org.nassagroup.lucid) |
 
 ## Flutter code samples
 
