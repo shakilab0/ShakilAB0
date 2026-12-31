@@ -2,12 +2,6 @@
 
 **Mobile Application Developer at Geonode** · Dhaka, Bangladesh · [LinkedIn](https://www.linkedin.com/in/shakilahmedab0/)
 
-I build Android, iOS and Windows apps with Flutter and Dart. At Geonode, I built the Windows app for [Zenshield VPN](https://zenshield.com/) and contribute to the Android app. My work covers server selection, connection management and diagnosing failures on real devices.
-
-## Open source
-
-[**docs_auto_sign**](https://pub.dev/packages/docs_auto_sign) is a Flutter package I built for placing a signature image in a PDF. It finds labels such as `Signature` or `Sign here` and returns the updated PDF as bytes. You can customize the search terms and image size. [View the source](https://github.com/shakilab0/docs_auto_sign)
-
 ## Apps I’ve worked on
 
 | App | What it does | Available on |
@@ -17,6 +11,17 @@ I build Android, iOS and Windows apps with Flutter and Dart. At Geonode, I built
 | **Status Background** | Turns quotes into shareable images with custom fonts and backgrounds. | [Android](https://play.google.com/store/apps/details?id=com.taagidtech.statusbackground) · [iOS](https://apps.apple.com/us/app/status-background/id1581085198) |
 | **Save The Link** | Organizes saved links in a single bookmark library. | [Android](https://play.google.com/store/apps/details?id=com.userlify.savethelink) · [iOS](https://apps.apple.com/us/app/save-the-link-bookmark-manager/id6785548582) |
 | **Lucid HRM** | Lets employees check attendance records, request leave and track approvals. | [Android](https://play.google.com/store/apps/details?id=org.nassagroup.lucid) |
+| **QuoteX (TextTalk: Quotes Daily)** | Turns quotes into shareable images and videos with custom fonts and backgrounds. | [Android](https://play.google.com/store/apps/details?id=com.logipx.mindfulquotes) |
+| **VocabUp** | Helps learners practice English vocabulary with short exercises and quizzes. | [Android](https://play.google.com/store/apps/details?id=com.userlify.vocabup) |
+| **UDF Scanner** | Scans, crops and enhances documents, then exports them as PDFs. | [iOS](https://apps.apple.com/us/app/udf-smart-lens-scan-to-pdf/id1592729125) |
+
+## My work at Geonode
+
+I build Android, iOS and Windows apps with Flutter and Dart. At Geonode, I built the Windows app for [Zenshield VPN](https://zenshield.com/) and contribute to the Android app. My work covers server selection, connection management and diagnosing failures on real devices.
+
+## Open source
+
+[**docs_auto_sign**](https://pub.dev/packages/docs_auto_sign) is a Flutter package I built for placing a signature image in a PDF. It finds labels such as `Signature` or `Sign here` and returns the updated PDF as bytes. You can customize the search terms and image size. [View the source](https://github.com/shakilab0/docs_auto_sign)
 
 ## Flutter code samples
 
