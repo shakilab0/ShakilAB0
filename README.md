@@ -1,22 +1,24 @@
-![MasterHead](https://1.bp.blogspot.com/-7A4WynwLsMw/XbBpCXG8fHI/AAAAAAAAMt4/uOa1bpLskYgrwGbllhSu2SDj_Mig8SXJQCLcBGAsYHQ/s1600/2000_600px.gif)
-<h1 align="center">Hi 👋, I'm Shakil Ahmed</h1>
-<h3 align="center">A passionate Mobile Apps developer from Bangladesh</h3>
-<img align="right" alt="Codding" width="400" src="https://miro.medium.com/max/1272/1*ZSVmWGcc1weENb0ShawWxw.gif">
+# Shakil Ahmed
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shakilab0&label=Profile%20views&color=0e75b6&style=flat" alt="shakilab0" /> </p>
+**Mobile Application Developer at Geonode** · Dhaka, Bangladesh · [LinkedIn](https://www.linkedin.com/in/shakilahmedab0/)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/shakilahmedab0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shakilahmedab0" height="30" width="40" /></a>
-<a href="https://fb.com/shakilab0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="shakilab0" height="30" width="40" /></a>
-<a href="https://instagram.com/shakilab0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="shakilab0" height="30" width="40" /></a>
-</p>
+I build Android, iOS and Windows apps with Flutter and Dart. At Geonode, I built the Windows app for [Zenshield VPN](https://zenshield.com/) and contribute to the Android app. My work covers server selection, connection management and diagnosing failures on real devices.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> </p>
+## Open source
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shakilab0&show_icons=true&locale=en&layout=compact" alt="shakilab0" /></p>
+[**docs_auto_sign**](https://pub.dev/packages/docs_auto_sign) is a Flutter package I built for placing a signature image in a PDF. It finds labels such as `Signature` or `Sign here` and returns the updated PDF as bytes. You can customize the search terms and image size. [View the source](https://github.com/shakilab0/docs_auto_sign)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shakilab0&show_icons=true&locale=en" alt="shakilab0" /></p>
+## Apps I’ve worked on
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shakilab0&" alt="shakilab0" /></p>
+| App | What it does | Available on |
+| --- | --- | --- |
+| **Zenshield VPN** | Lets users choose a VPN server and manage their connection. | [Windows and Android](https://zenshield.com/download) |
+| **Sleep Sounds** | Lets listeners mix nature sounds and set a sleep timer. | [Android](https://play.google.com/store/apps/details?id=com.relaxing.nature.soothing.sounds) · [iOS](https://apps.apple.com/us/app/sleep-sounds-white-noise-mix/id6754354522) |
+| **Text Background** | Turns quotes into shareable images with custom fonts and backgrounds. | [Android](https://play.google.com/store/apps/details?id=com.taagidtech.statusbackground) |
+| **Save The Link** | Organizes saved links in a single bookmark library. | [Android](https://play.google.com/store/apps/details?id=com.userlify.savethelink) |
+
+## Flutter code samples
+
+- [REST API examples](https://github.com/shakilab0/Flutter-Rest-Api-Tutorials-With-Example) — Send GET and POST requests, parse JSON and display results in a list.
+- [Clean architecture with GetX](https://github.com/shakilab0/clean-architecture-with-getx) — Explore how controllers, use cases and a Dio client fit together.
+- [REST APIs with BLoC](https://github.com/shakilab0/web_rest_api_bloc) — Follow a profile request from a BLoC event through the web service to the UI.
